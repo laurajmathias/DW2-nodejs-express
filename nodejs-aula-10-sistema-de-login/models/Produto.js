@@ -2,7 +2,7 @@
 // Model Produto
 
 // Importando o arquivo de conexão
-import connection from "../config/sequelize-config.js";
+import connection from "../controllers/config/sequelize-config.js";
 
 // Importando a biblioteca do Sequelize
 import Sequelize from "sequelize";

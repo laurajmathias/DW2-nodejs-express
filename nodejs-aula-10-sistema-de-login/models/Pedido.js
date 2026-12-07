@@ -1,7 +1,7 @@
 //Pedidos: 
 
 //Importando o arquivo de conexão 
-import connection from "../config/sequelize-config.js";
+import connection from "../controllers/config/sequelize-config.js";
 
 //importando a biblioteca do sequelize 
 import  Sequelize  from "sequelize";

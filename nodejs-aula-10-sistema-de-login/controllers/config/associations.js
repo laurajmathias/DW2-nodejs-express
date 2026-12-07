@@ -1,10 +1,10 @@
 // Neste arquivo, será definido os relacionamentos "associations" entre as tabelas
 
 //Mddel Cliente 
-import Cliente from "../models/Cliente.js";
+import Cliente from "../../models/Cliente.js";
 
 //Model Pedido 
-import Pedido from "../models/Pedido.js";
+import Pedido from "../../models/Pedido.js";
 
 //Definindo os relacionamentos entre os modos 
 
